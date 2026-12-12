@@ -414,7 +414,10 @@ export const jobLogsRelations = relations(jobLogs, ({ one }) => ({
 export const subscriptions = pgTable('subscriptions', {
   id: uuid('id').primaryKey().defaultRandom(),
   organizationId: uuid('organization_id').references(() => organizations.id).notNull().unique(),
-  stripeCustomerId: text('stripe_customer_id').notNull(),
+  // Nullable: free-plan subscriptions are created at signup before any Stripe
+  // customer exists. The NOT NULL constraint caused create-user-org to fail the
+  // subscription insert for every free signup (Postgres 23502).
+  stripeCustomerId: text('stripe_customer_id'),
   stripeSubscriptionId: text('stripe_subscription_id'),
   plan: subscriptionPlanEnum('plan').default('free').notNull(),
   status: subscriptionStatusEnum('status').default('active').notNull(),
