@@ -237,7 +237,8 @@ export default function SubscriptionsPage() {
   const filteredSubs = sort.sortData(subscriptions.filter(sub => {
     const matchesSearch = search === '' ||
       sub.orgName.toLowerCase().includes(search.toLowerCase()) ||
-      sub.stripeCustomerId.toLowerCase().includes(search.toLowerCase());
+      // Free subs have a null stripe_customer_id (no Stripe customer yet).
+      (sub.stripeCustomerId || '').toLowerCase().includes(search.toLowerCase());
 
     let matchesStatus = false;
     if (statusFilter === 'all') {

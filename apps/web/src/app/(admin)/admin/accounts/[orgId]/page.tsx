@@ -627,18 +627,20 @@ export default function OrgDetailPage() {
             </div>
             {subscription && (
               <div className="space-y-3">
-                <div className="flex items-center gap-2 text-sm">
-                  <CreditCard className="h-4 w-4 text-slate-400" />
-                  <span className="text-slate-500">Stripe Customer:</span>
-                  <a
-                    href={`https://dashboard.stripe.com/customers/${subscription.stripeCustomerId}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-medium text-blue-600 hover:underline"
-                  >
-                    {subscription.stripeCustomerId}
-                  </a>
-                </div>
+                {subscription.stripeCustomerId && (
+                  <div className="flex items-center gap-2 text-sm">
+                    <CreditCard className="h-4 w-4 text-slate-400" />
+                    <span className="text-slate-500">Stripe Customer:</span>
+                    <a
+                      href={`https://dashboard.stripe.com/customers/${subscription.stripeCustomerId}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-medium text-blue-600 hover:underline"
+                    >
+                      {subscription.stripeCustomerId}
+                    </a>
+                  </div>
+                )}
                 {subscription.currentPeriodEnd && (
                   <div className="flex items-center gap-2 text-sm">
                     <Calendar className="h-4 w-4 text-slate-400" />

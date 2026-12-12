@@ -47,17 +47,11 @@ export async function POST(request: NextRequest) {
     try {
       const supabaseAdmin = createServiceClient();
 
-      // Link to a registered user if the sender matches one, so their ticket
-      // sorts to the top of the inbox (same signal as inbound email).
-      let userId: string | null = null;
-      const { data: existingUser } = await supabaseAdmin
-        .from('users')
-        .select('id')
-        .eq('email', email)
-        .limit(1)
-        .maybeSingle();
-      if (existingUser) userId = existingUser.id;
-
+      // NOTE: do NOT link user_id from the submitted email. This endpoint is
+      // public and unauthenticated, so the email is unverified — linking it
+      // would let anyone attach a ticket to a real customer (and push it up the
+      // customer-first inbox ranking) by typing their address. user_email still
+      // records what they entered for display/reply.
       const ticketMessage =
         `From: ${name} <${email}>\n` +
         (company ? `Company: ${company}\n` : '') +
@@ -65,7 +59,7 @@ export async function POST(request: NextRequest) {
         message;
 
       const { error: ticketError } = await supabaseAdmin.from('feedback').insert({
-        user_id: userId,
+        user_id: null,
         user_email: email,
         type: 'question',
         status: 'new',
