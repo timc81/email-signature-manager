@@ -76,6 +76,7 @@ type TicketType = 'bug' | 'feature' | 'question' | 'email' | 'sales' | 'other';
 interface FeedbackEntry {
   id: string;
   userEmail: string | null;
+  userId: string | null;
   type: TicketType;
   message: string;
   htmlBody: string | null;
@@ -267,6 +268,7 @@ export default function TicketsPage() {
           const newEntry: FeedbackEntry = {
             id: item.id,
             userEmail: item.user_email,
+            userId: item.user_id || null,
             type: item.type,
             message: item.message,
             htmlBody: item.html_body || null,
@@ -435,6 +437,10 @@ export default function TicketsPage() {
         partner_organization:partner_organization_id(id, name),
         assigned_user:assigned_to(id, email)
       `, { count: 'exact' })
+      // Surface tickets from actual users/customers first across ALL pages:
+      // inbound emails set user_id when the sender is a registered user (every
+      // signup is one), so non-null user_id rises to the top, then newest first.
+      .order('user_id', { ascending: true, nullsFirst: false })
       .order('created_at', { ascending: false })
       .range(page * PAGE_SIZE, (page + 1) * PAGE_SIZE - 1);
 
@@ -499,6 +505,7 @@ export default function TicketsPage() {
     const mapped: FeedbackEntry[] = (data || []).map((item: any) => ({
       id: item.id,
       userEmail: item.user_email,
+      userId: item.user_id || null,
       type: item.type,
       message: item.message,
       htmlBody: item.html_body || null,
@@ -1038,15 +1045,18 @@ export default function TicketsPage() {
       return true;
     });
     const sorted = sort.sortData(filtered);
-    // Pin unread (new) tickets to top only when sorting by createdAt (default)
+    // Default view (sorting by createdAt): put tickets from actual users/customers
+    // first, and within every group pin unread (new) above read, newest first.
+    // Rank: customer-unread(0) < customer-read(1) < other-unread(2) < other-read(3).
     if (sort.sortField === 'createdAt') {
-      const unread = sorted.filter(t => t.status === 'new').sort((a, b) =>
-        new Date(b.updatedAt || b.createdAt).getTime() - new Date(a.updatedAt || a.createdAt).getTime()
-      );
-      const read = sorted.filter(t => t.status !== 'new').sort((a, b) =>
-        new Date(b.updatedAt || b.createdAt).getTime() - new Date(a.updatedAt || a.createdAt).getTime()
-      );
-      return [...unread, ...read];
+      const isFromUser = (t: FeedbackEntry) => !!(t.userId || t.organizationId);
+      const rank = (t: FeedbackEntry) => (isFromUser(t) ? 0 : 2) + (t.status === 'new' ? 0 : 1);
+      const byRecency = (a: FeedbackEntry, b: FeedbackEntry) =>
+        new Date(b.updatedAt || b.createdAt).getTime() - new Date(a.updatedAt || a.createdAt).getTime();
+      return [...sorted].sort((a, b) => {
+        const r = rank(a) - rank(b);
+        return r !== 0 ? r : byRecency(a, b);
+      });
     }
     return sorted;
   }, [tickets, hideSnoozed, sort.sortField, sort.sortDir]);
