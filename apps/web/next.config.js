@@ -27,6 +27,9 @@ const nextConfig = {
     return [
       // Canonical: /integrations/google-workspace → /google-workspace
       { source: '/integrations/google-workspace', destination: '/google-workspace', permanent: true },
+      // Recover ranking: Google indexed /alternatives/bulksignature (pos ~2.8) but the page
+      // lives at /compare/bulksignature (comparisons data). Old URL 404s — 301 to preserve equity.
+      { source: '/alternatives/bulksignature', destination: '/compare/bulksignature', permanent: true },
     ];
   },
   // IndexNow key file is now served via middleware at runtime (no rebuild needed)

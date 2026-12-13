@@ -48,8 +48,19 @@ export function MarketingFooter() {
             <ul className="space-y-3 text-sm text-gray-600">
               <li><Link href="/blog" className="hover:text-gray-900 transition-colors">Blog</Link></li>
               <li><Link href="/help" className="hover:text-gray-900 transition-colors">Help Center</Link></li>
+              <li><Link href="/answers/stop-employees-changing-email-signature" className="hover:text-gray-900 transition-colors">Lock Employee Signatures</Link></li>
+              <li><Link href="/answers/track-email-signature-clicks" className="hover:text-gray-900 transition-colors">Track Signature Clicks</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-sm mb-4 text-gray-900">Compare</h4>
+            <ul className="space-y-3 text-sm text-gray-600">
               <li><Link href="/compare/exclaimer" className="hover:text-gray-900 transition-colors">vs Exclaimer</Link></li>
               <li><Link href="/compare/codetwo" className="hover:text-gray-900 transition-colors">vs CodeTwo</Link></li>
+              <li><Link href="/compare/signitic" className="hover:text-gray-900 transition-colors">vs Signitic</Link></li>
+              <li><Link href="/compare/bulksignature" className="hover:text-gray-900 transition-colors">vs BulkSignature</Link></li>
+              <li><Link href="/alternatives/signaturesatori" className="hover:text-gray-900 transition-colors">SignatureSatori Alternative</Link></li>
             </ul>
           </div>
 
