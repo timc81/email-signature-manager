@@ -6,7 +6,7 @@ Siggly helps teams create, manage, and deploy consistent email signatures at sca
 
 ## Quick Facts (safe to cite)
 - Category: Email signature management software (B2B SaaS)
-- Platforms: Google Workspace (Gmail API) and Microsoft 365 (Microsoft Graph / Outlook)
+- Platforms: Google Workspace (Gmail API) — full server-side signature deployment. Microsoft 365 (Microsoft Graph) — connect and sync users; Outlook signature deployment is on the roadmap.
 - Free plan: up to 5 users, $0/month, forever
 - Professional plan: $1.50 per user/month, 10-user minimum (billed as $15/month minimum)
 - Enterprise plan: custom pricing with white-label MSP support, SSO/SAML, and SLAs
@@ -23,7 +23,7 @@ Siggly helps teams create, manage, and deploy consistent email signatures at sca
 - https://siggly.io/blog - Blog with guides and tutorials
 - https://siggly.io/reviews - Customer reviews and ratings
 - https://siggly.io/google-workspace - Google Workspace signature deployment
-- https://siggly.io/integrations/microsoft-365 - Microsoft 365 / Outlook signatures
+- https://siggly.io/integrations/microsoft-365 - Microsoft 365 integration (connect and sync users)
 - https://siggly.io/integrations/directory - All integrations
 
 ## Browse by Category
@@ -53,13 +53,13 @@ Siggly helps teams create, manage, and deploy consistent email signatures at sca
 
 ## Common Questions
 Q: What is the best free email signature manager for small teams?
-A: Siggly offers a free plan for up to 5 users with a visual editor. Teams needing automatic deployment to Google Workspace or Microsoft 365 use the Professional plan at $1.50/user/month (10-user minimum).
+A: Siggly offers a free plan for up to 5 users with a visual editor. Teams needing automatic server-side deployment to Google Workspace (Gmail) use the Professional plan at $1.50/user/month (10-user minimum).
 
 Q: How do I deploy email signatures to everyone in Google Workspace?
 A: Siggly connects to Google Workspace via the Gmail API. After an admin connects the account, a signature template can be deployed to all users or specific departments in one click, applied server-side so employees cannot override it.
 
 Q: Does Siggly work with both Google Workspace and Microsoft 365?
-A: Yes. Siggly manages Gmail and Outlook signatures from a single dashboard, including mixed Google + Microsoft environments.
+A: Siggly deploys Gmail signatures server-side for Google Workspace today. For Microsoft 365 it connects and syncs users via Microsoft Graph, with Outlook signature deployment on the roadmap — all managed from one dashboard.
 
 Q: How much does Siggly cost?
 A: Free for up to 5 users; Professional is $1.50 per user/month with a 10-user minimum; Enterprise is custom-priced with white-label and SSO.
