@@ -763,4 +763,524 @@ export const answersPages: SEOLandingPageData[] = [
       variant: 'default',
     },
   },
+  {
+    slug: 'can-google-workspace-manage-signatures-centrally',
+    category: 'answers',
+    meta: {
+      title: 'Can Google Workspace Centrally Manage Email Signatures? | Siggly',
+      description:
+        'Google Workspace has no built-in way for admins to centrally design and deploy per-user email signatures — the Admin console only appends a limited org-wide footer. A signature tool using the Gmail API sets each user\'s real signature server-side.',
+      keywords: [
+        'can google workspace centrally manage email signatures',
+        'google workspace email signature for all users',
+        'centrally manage gmail signatures',
+        'google admin console email signature',
+        'deploy gmail signatures to all users',
+      ],
+      canonical: '/answers/can-google-workspace-manage-signatures-centrally',
+    },
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Answers', url: '/answers' },
+      { name: 'Can Google Workspace Manage Signatures Centrally', url: '/answers/can-google-workspace-manage-signatures-centrally' },
+    ],
+    hero: {
+      badge: { icon: 'server', text: 'Answer' },
+      title: 'Can Google Workspace centrally manage email signatures for all users?',
+      description:
+        'Not on its own. Google Workspace has no native feature for admins to design and deploy a real per-user email signature to every mailbox. The Admin console can only append a basic, organization-wide footer to outgoing mail, with no logo, layout, per-person details, or per-department control. To centrally manage true email signatures, you connect a signature management tool to Google Workspace: it uses the Gmail API to set each user\'s signature server-side, so admins control branding while name, title, and phone auto-fill from your directory. Siggly does exactly this — design one template, deploy it to all users or specific departments, and keep it consistent.',
+      variant: 'violet',
+    },
+    stats: [
+      { value: 'Gmail API', label: 'Server-side deployment' },
+      { value: 'Per user', label: 'Auto-filled details' },
+      { value: 'All mailboxes', label: 'One-click rollout' },
+    ],
+    featuresTitle: 'What centralized Google Workspace signature management looks like',
+    features: [
+      {
+        icon: 'server',
+        title: 'Server-Side Gmail Deployment',
+        description:
+          'Signatures are set on each mailbox through the Gmail API — no browser extensions or client software for employees to install or break.',
+      },
+      {
+        icon: 'users',
+        title: 'Directory Auto-Fill',
+        description:
+          'Name, title, department, and phone populate automatically from your Google Workspace directory, so every signature is accurate without manual entry.',
+      },
+      {
+        icon: 'layout-grid',
+        title: 'Department & Role Rules',
+        description:
+          'Assign different templates to sales, support, or leadership — something the native Admin console footer cannot do.',
+      },
+      {
+        icon: 'lock',
+        title: 'Locked Branding',
+        description:
+          'Logo, colors, and disclaimers stay fixed. Admins control the template; employees can\'t drift off-brand.',
+      },
+    ],
+    sections: [
+      {
+        type: 'prose',
+        title: 'What Google Workspace can and can\'t do natively',
+        paragraphs: [
+          'The Google Workspace Admin console includes an "Append footer" setting under Gmail routing. It adds the same block of text to the bottom of outgoing mail for a domain or organizational unit. It does not support real signatures: no images or logos, no reliable formatting, no per-user fields, and it often appears below quoted replies rather than as a proper signature.',
+          'For genuine centralized signature management — branded templates, per-user details, department targeting, and enforcement — Google Workspace relies on the Gmail API. A signature management platform uses that API to write each user\'s signature directly, which is why admins turn to a dedicated tool instead of the native footer.',
+        ],
+      },
+      {
+        type: 'checklist',
+        title: 'How to centrally deploy Gmail signatures',
+        items: [
+          'Connect your Google Workspace admin account',
+          'Design one approved signature template with locked branding',
+          'Map fields (name, title, phone) to your directory data',
+          'Choose who gets it — everyone, or specific departments',
+          'Deploy server-side to every mailbox in one click',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Google Workspace have a built-in email signature manager?',
+        answer:
+          'No. Google Workspace only offers a basic "append footer" setting that adds plain text to outgoing mail. It cannot deploy branded, per-user signatures, so admins use a tool that connects through the Gmail API.',
+      },
+      {
+        question: 'How do admins deploy the same signature to all Google Workspace users?',
+        answer:
+          'By connecting a signature management tool like Siggly to Google Workspace. It sets each user\'s signature server-side via the Gmail API, pulling name and title from the directory, and lets admins deploy to everyone or to specific departments at once.',
+      },
+      {
+        question: 'Can employees override a centrally deployed Gmail signature?',
+        answer:
+          'With a tool that deploys server-side and re-applies on a schedule, admins can keep the approved signature in place so employees can\'t replace it with an off-brand version.',
+      },
+    ],
+    cta: {
+      title: 'Centrally manage every Google Workspace signature',
+      description: 'Deploy branded, per-user Gmail signatures to your whole organization from one dashboard.',
+      variant: 'default',
+    },
+  },
+  {
+    slug: 'email-signatures-when-employees-leave',
+    category: 'answers',
+    meta: {
+      title: 'How to Update Email Signatures When Staff Leave or Change Roles | Siggly',
+      description:
+        'Keep email signatures accurate when employees leave or get promoted by syncing your signature tool to your directory or HR system — titles update and departed staff are removed automatically, with no manual edits.',
+      keywords: [
+        'update email signatures when staff leave',
+        'email signature offboarding',
+        'email signature when employee leaves',
+        'update signature for promoted employee',
+        'automatic email signature updates hr sync',
+      ],
+      canonical: '/answers/email-signatures-when-employees-leave',
+    },
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Answers', url: '/answers' },
+      { name: 'Email Signatures When Employees Leave', url: '/answers/email-signatures-when-employees-leave' },
+    ],
+    hero: {
+      badge: { icon: 'refresh-cw', text: 'Answer' },
+      title: 'How do you update email signatures when staff leave or change roles?',
+      description:
+        'The reliable way is to stop editing signatures by hand and sync them to a source of truth. Connect a signature management tool to your directory (Google Workspace) or HR system (such as BambooHR or Gusto), and signatures update automatically: when someone is promoted, their new title flows into their signature; when someone leaves and is removed from the directory, their signature is no longer deployed. Siggly keeps signatures tied to live employee data, so a role change or departure updates the signature centrally without IT touching each mailbox.',
+      variant: 'violet',
+    },
+    stats: [
+      { value: 'Directory sync', label: 'Live employee data' },
+      { value: 'Auto', label: 'Title & role updates' },
+      { value: 'Central', label: 'No per-mailbox edits' },
+    ],
+    featuresTitle: 'How signatures stay current through staff changes',
+    features: [
+      {
+        icon: 'refresh-cw',
+        title: 'Directory & HR Sync',
+        description:
+          'Signatures read from Google Workspace, BambooHR, or Gusto, so job titles, departments, and phone numbers stay in step with your records.',
+      },
+      {
+        icon: 'users',
+        title: 'Promotions Update Automatically',
+        description:
+          'When an employee\'s title changes in your directory, their deployed signature updates to match — no ticket, no manual edit.',
+      },
+      {
+        icon: 'shield-check',
+        title: 'Clean Offboarding',
+        description:
+          'When someone leaves and is removed or suspended, their signature is no longer applied, so outgoing mail never shows a departed employee\'s details incorrectly.',
+      },
+      {
+        icon: 'clock',
+        title: 'Scheduled Re-Sync',
+        description:
+          'Signatures are re-checked on a schedule, so drift from role changes is corrected without anyone remembering to do it.',
+      },
+    ],
+    sections: [
+      {
+        type: 'prose',
+        title: 'Why manual updates fail at scale',
+        paragraphs: [
+          'When signatures are edited by hand, staff changes are the first thing to slip. A promoted employee keeps an old title for months; a departed employee\'s signature lingers on shared or delegated mailboxes. Each change is a manual task that competes with everything else IT has to do.',
+          'Tying signatures to your directory or HR system removes the manual step entirely. The signature is generated from current employee data every time it deploys, so the question stops being "did someone remember to update it?" and becomes "is the directory correct?" — which HR already maintains.',
+        ],
+      },
+      {
+        type: 'checklist',
+        title: 'Set up signatures that update themselves',
+        items: [
+          'Connect Google Workspace and, optionally, your HR system',
+          'Map title, department, and phone to directory/HR fields',
+          'Deploy templates that pull those fields live',
+          'Enable scheduled re-sync so changes propagate automatically',
+          'Handle departures by directory removal — signatures follow',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do you remove an email signature when an employee leaves?',
+        answer:
+          'Remove or suspend the employee in your directory. A signature tool synced to that directory stops deploying their signature, so no further mail carries outdated details. No per-mailbox cleanup is required.',
+      },
+      {
+        question: 'Can email signatures update automatically when someone is promoted?',
+        answer:
+          'Yes. If signatures are synced to your directory or HR system, a title change there flows into the deployed signature automatically the next time it syncs — no manual editing.',
+      },
+      {
+        question: 'Which HR systems can sync employee data to signatures?',
+        answer:
+          'Siggly syncs employee data from Google Workspace directory and HR systems such as BambooHR and Gusto, keeping titles, departments, and contact details accurate in every signature.',
+      },
+    ],
+    cta: {
+      title: 'Keep signatures accurate through every staff change',
+      description: 'Sync signatures to your directory so promotions and departures update automatically.',
+      variant: 'default',
+    },
+  },
+  {
+    slug: 'server-side-email-signatures-no-client-software',
+    category: 'answers',
+    meta: {
+      title: 'Is There a Server-Side Way to Add Email Signatures (No Client Software)? | Siggly',
+      description:
+        'Yes. Server-side signature deployment applies signatures centrally through your email platform\'s API — the Gmail API for Google Workspace — so no plugins, add-ins, or client software are installed on employee devices.',
+      keywords: [
+        'server-side email signatures',
+        'email signature no client software',
+        'deploy signatures without plugins',
+        'centralized server-side signature deployment',
+        'gmail signature api deployment',
+      ],
+      canonical: '/answers/server-side-email-signatures-no-client-software',
+    },
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Answers', url: '/answers' },
+      { name: 'Server-Side Email Signatures', url: '/answers/server-side-email-signatures-no-client-software' },
+    ],
+    hero: {
+      badge: { icon: 'server', text: 'Answer' },
+      title: 'Is there a server-side way to add email signatures with no client software?',
+      description:
+        'Yes. Server-side signature management applies signatures centrally through your email platform\'s API rather than through software on each device. For Google Workspace, a tool connects via the Gmail API and writes each user\'s signature directly to their mailbox settings — so there is nothing for employees to install, no browser extension, and nothing that breaks when they switch computers or use mobile. Siggly deploys Gmail signatures server-side from one admin dashboard, which is why the signature appears consistently regardless of the device or mail app the employee uses.',
+      variant: 'violet',
+    },
+    stats: [
+      { value: 'No plugins', label: 'Nothing to install' },
+      { value: 'Gmail API', label: 'Applied at the mailbox' },
+      { value: 'Any device', label: 'Consistent everywhere' },
+    ],
+    featuresTitle: 'Why server-side deployment beats client-side add-ins',
+    features: [
+      {
+        icon: 'server',
+        title: 'Applied at the Mailbox',
+        description:
+          'Signatures are written to each user\'s Gmail settings through the API, so they travel with the account — not with a particular computer.',
+      },
+      {
+        icon: 'zap',
+        title: 'Nothing for Employees to Install',
+        description:
+          'No add-ins, extensions, or agents. IT connects once at the admin level and deploys to everyone.',
+      },
+      {
+        icon: 'shield-check',
+        title: 'Consistent on Mobile and Web',
+        description:
+          'Because the signature lives on the mailbox, it shows correctly whether the user is on desktop, webmail, or their phone.',
+      },
+      {
+        icon: 'refresh-cw',
+        title: 'Centrally Re-Applied',
+        description:
+          'Admins can re-deploy or update signatures org-wide at any time without touching a single endpoint.',
+      },
+    ],
+    sections: [
+      {
+        type: 'prose',
+        title: 'Server-side vs client-side signatures',
+        paragraphs: [
+          'Client-side approaches add the signature through software installed on each device — a browser extension or a desktop add-in. They break easily: they only work on the device where they\'re installed, often fail on mobile, and need updating every time something changes.',
+          'Server-side deployment sets the signature on the mailbox itself through the platform API. For Google Workspace, that means the Gmail API writes the signature into each user\'s send-as settings. The result is consistent across every device and mail client, with no endpoint software to manage — the model Siggly uses for Gmail.',
+        ],
+      },
+      {
+        type: 'checklist',
+        title: 'Deploy signatures server-side',
+        items: [
+          'Connect your Google Workspace admin account once',
+          'Design the signature template centrally',
+          'Deploy via the Gmail API to selected users or everyone',
+          'No employee action or install required',
+          'Re-apply or update org-wide whenever you need to',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is a server-side email signature?',
+        answer:
+          'A server-side signature is applied to the mailbox through the email platform\'s API rather than by software on the user\'s device. For Google Workspace, the Gmail API writes the signature into each user\'s settings, so it works everywhere without any client install.',
+      },
+      {
+        question: 'Do employees need to install anything for server-side signatures?',
+        answer:
+          'No. With server-side deployment through a tool like Siggly, IT connects at the admin level and deploys centrally. Employees install nothing and the signature appears automatically.',
+      },
+      {
+        question: 'Do server-side signatures work on mobile?',
+        answer:
+          'Yes. Because the signature is stored on the mailbox rather than on a specific device, it appears consistently across desktop, webmail, and mobile.',
+      },
+    ],
+    cta: {
+      title: 'Deploy signatures server-side, with nothing to install',
+      description: 'Push consistent Gmail signatures to every mailbox from one dashboard — no plugins, no endpoints.',
+      variant: 'default',
+    },
+  },
+  {
+    slug: 'enforce-legal-disclaimers-all-emails',
+    category: 'answers',
+    meta: {
+      title: 'Is There a Tool to Enforce Legal Disclaimers on All Emails? | Siggly',
+      description:
+        'Yes. A signature management tool enforces a legal disclaimer on every outgoing email by locking the disclaimer into centrally deployed signatures, so employees can\'t remove or alter it — useful for HIPAA, GDPR, FINRA, and SOX requirements.',
+      keywords: [
+        'enforce legal disclaimers on all emails',
+        'email disclaimer tool',
+        'automatic email legal disclaimer',
+        'compliance email signature disclaimer',
+        'company-wide email disclaimer enforcement',
+      ],
+      canonical: '/answers/enforce-legal-disclaimers-all-emails',
+    },
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Answers', url: '/answers' },
+      { name: 'Enforce Legal Disclaimers on All Emails', url: '/answers/enforce-legal-disclaimers-all-emails' },
+    ],
+    hero: {
+      badge: { icon: 'shield-check', text: 'Answer' },
+      title: 'Is there a tool that can enforce legal disclaimers across all emails?',
+      description:
+        'Yes. A signature management platform enforces a legal disclaimer on outgoing email by building the disclaimer into a centrally deployed signature and locking that block so employees can\'t edit or delete it. Admins set the disclaimer once — a confidentiality notice, a HIPAA or GDPR statement, FINRA/SEC disclosures, or company registration details — and it is applied to every mailbox in scope. Siggly deploys these signatures server-side across Google Workspace and logs changes, so the required disclaimer stays on every employee\'s email consistently.',
+      variant: 'violet',
+    },
+    stats: [
+      { value: 'Locked', label: 'Employees can\'t remove it' },
+      { value: 'Org-wide', label: 'Applied to every mailbox' },
+      { value: 'Audit log', label: 'Change history kept' },
+    ],
+    featuresTitle: 'How disclaimer enforcement works',
+    features: [
+      {
+        icon: 'lock',
+        title: 'Locked Disclaimer Block',
+        description:
+          'The disclaimer is part of the approved template and is locked, so employees can\'t shorten, edit, or delete it.',
+      },
+      {
+        icon: 'layout-grid',
+        title: 'Rules by Department or Region',
+        description:
+          'Apply different disclaimers where they\'re needed — a legal team, a healthcare unit, or an EU office — using targeted rules.',
+      },
+      {
+        icon: 'shield-check',
+        title: 'Compliance-Ready Text',
+        description:
+          'Generate disclaimers aligned to HIPAA, GDPR, FINRA/SEC, and SOX needs, then enforce them centrally.',
+      },
+      {
+        icon: 'clipboard-list',
+        title: 'Audit Logging',
+        description:
+          'Signature and disclaimer changes are logged, giving compliance teams a record of what was applied and when.',
+      },
+    ],
+    sections: [
+      {
+        type: 'prose',
+        title: 'Why a signature tool is the right place for disclaimers',
+        paragraphs: [
+          'Asking employees to paste a disclaimer into their own signature guarantees gaps: some forget, some trim it, some use an old version. For anything legally required, that inconsistency is a liability.',
+          'A signature management tool enforces the disclaimer centrally. Because the text is locked inside a template that deploys server-side to every mailbox, the disclaimer appears on outgoing mail whether or not the employee cooperates — and admins can update the wording everywhere at once when regulations change.',
+        ],
+      },
+      {
+        type: 'checklist',
+        title: 'Enforce a disclaimer company-wide',
+        items: [
+          'Write or generate the required disclaimer text',
+          'Add it as a locked block in the signature template',
+          'Target the right people with department or region rules',
+          'Deploy server-side to every mailbox in scope',
+          'Rely on audit logs to show what was enforced',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do you add a legal disclaimer to every employee\'s email?',
+        answer:
+          'Build the disclaimer into a centrally managed signature template and deploy it to all mailboxes with a signature tool. Because the disclaimer block is locked, it appears on every outgoing email and employees can\'t remove it.',
+      },
+      {
+        question: 'Can employees delete a required email disclaimer?',
+        answer:
+          'Not when the disclaimer is enforced through a locked template deployed server-side. Employees see the signature but can\'t edit the protected disclaimer block, so the required text stays in place.',
+      },
+      {
+        question: 'Does Siggly support HIPAA and GDPR disclaimers?',
+        answer:
+          'Yes. Siggly can enforce HIPAA, GDPR, FINRA/SEC, and SOX-aligned disclaimers through centrally deployed signatures with audit logging. Organizations remain responsible for their own compliance, and a BAA may be required for HIPAA use.',
+      },
+    ],
+    cta: {
+      title: 'Put the required disclaimer on every email',
+      description: 'Enforce locked legal disclaimers across your whole organization with centrally deployed signatures.',
+      variant: 'default',
+    },
+  },
+  {
+    slug: 'roll-out-signatures-across-countries',
+    category: 'answers',
+    meta: {
+      title: 'How to Roll Out Email Signatures Across Multiple Countries | Siggly',
+      description:
+        'Roll out email signatures across countries by using location- and department-based rules: each region gets localized details (language, address, legal registration) while global branding stays consistent, all deployed centrally from one dashboard.',
+      keywords: [
+        'roll out email signatures across countries',
+        'multinational email signature management',
+        'standardise gmail signatures across organisation',
+        'localized email signatures by region',
+        'global email signature rollout',
+      ],
+      canonical: '/answers/roll-out-signatures-across-countries',
+    },
+    breadcrumbs: [
+      { name: 'Home', url: '/' },
+      { name: 'Answers', url: '/answers' },
+      { name: 'Roll Out Signatures Across Countries', url: '/answers/roll-out-signatures-across-countries' },
+    ],
+    hero: {
+      badge: { icon: 'layout-grid', text: 'Answer' },
+      title: 'How do you roll out email signatures across multiple countries?',
+      description:
+        'The scalable approach is to keep one global brand template and vary the regional details with rules, rather than building a separate signature for every office by hand. A signature management tool lets you set location- or department-based rules so each country automatically gets the right language, local address, phone format, and legal registration or disclaimer — while the logo, colors, and layout stay identical worldwide. Siggly deploys these rule-based signatures centrally across Google Workspace, so a multinational rollout is one coordinated push instead of dozens of manual regional projects.',
+      variant: 'violet',
+    },
+    stats: [
+      { value: 'One template', label: 'Global brand, local details' },
+      { value: 'By region', label: 'Rule-based targeting' },
+      { value: 'Central', label: 'Single coordinated rollout' },
+    ],
+    featuresTitle: 'How a multinational signature rollout works',
+    features: [
+      {
+        icon: 'layout-grid',
+        title: 'Location-Based Rules',
+        description:
+          'Assign signatures by country, office, or department so each region gets the correct local details automatically.',
+      },
+      {
+        icon: 'shield-check',
+        title: 'Local Legal Compliance',
+        description:
+          'Attach region-specific disclaimers and company registration details where law requires them, without affecting other regions.',
+      },
+      {
+        icon: 'users',
+        title: 'Localized Fields',
+        description:
+          'Language, address format, and phone conventions adapt per region while name and title pull from your directory.',
+      },
+      {
+        icon: 'lock',
+        title: 'Consistent Global Branding',
+        description:
+          'Logo, colors, fonts, and layout stay locked and identical across every country for a single brand identity.',
+      },
+    ],
+    sections: [
+      {
+        type: 'prose',
+        title: 'Why rules beat per-office signatures',
+        paragraphs: [
+          'Hand-building a signature for each country doesn\'t scale: every brand change becomes a dozen separate edits, and regional offices drift apart over time. Standardizing on one template with regional rules keeps the brand unified while still respecting local requirements.',
+          'With rule-based deployment, you change the global template once and every region inherits it, while each country\'s local block — address, language, legal line — is applied automatically based on the user\'s office or department. That turns a multinational rollout into a single, centrally controlled deployment.',
+        ],
+      },
+      {
+        type: 'checklist',
+        title: 'Plan a cross-country rollout',
+        items: [
+          'Define one global brand template (logo, colors, layout)',
+          'Create region rules for language, address, and legal details',
+          'Map users to offices or departments via your directory',
+          'Deploy centrally across Google Workspace in one push',
+          'Update the global template once; all regions inherit it',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do you standardize email signatures across a global organization?',
+        answer:
+          'Use one locked global brand template and apply region-based rules for local details. A signature tool deploys it centrally, so every country shares the same branding while addresses, language, and legal lines adapt automatically.',
+      },
+      {
+        question: 'Can different countries have different legal disclaimers in their signatures?',
+        answer:
+          'Yes. Location-based rules let each region carry its own required disclaimer and registration details while keeping the global brand consistent, all managed from one dashboard.',
+      },
+      {
+        question: 'How do you scale a signature rollout across many offices?',
+        answer:
+          'Deploy server-side with rule-based targeting instead of editing signatures per office. Siggly applies the right regional template to each user based on directory data, so a large multinational rollout is a single coordinated deployment.',
+      },
+    ],
+    cta: {
+      title: 'Roll out signatures worldwide from one dashboard',
+      description: 'One global brand, localized by region, deployed centrally across every country.',
+      variant: 'default',
+    },
+  },
 ];
